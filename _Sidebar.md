@@ -1,0 +1,17 @@
+**Andreaitemmaker**
+
+- [[Home]]
+- [[Getting started]]
+- [[Configuration]]
+- [[Items]]
+- [[Armor]]
+- [[Blocks]]
+- [[Furniture]]
+- [[Mechanics]]
+- [[Resource packs]]
+- [[Commands]]
+- [[Developer API]]
+- [[Compatibility]]
+- [[Security]]
+- [[Manual testing]]
+- [[FAQ]]
