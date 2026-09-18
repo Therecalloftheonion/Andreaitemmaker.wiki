@@ -25,7 +25,7 @@ limitation, not a plugin one. Body armor renders from a 2D layer texture
 
 ## How do I add items?
 
-1. Create `plugins/Andreaitemmaker/items/my_item.yml` (see [items.md](items.md)).
+1. Create `plugins/Andreaitemmaker/items/my_item.yml` (see [[Getting started]]).
 2. Run `/aitem reload`.
 3. `/aitem give my_item`.
 
@@ -46,7 +46,7 @@ Players then download from your URL instead of the built-in server.
 
 ## Which versions are supported?
 
-1.20.5 through 26.2+, pack formats 32 → 88. See [compatibility.md](compatibility.md).
+1.20.5 through 26.2+, pack formats 32 → 88. See [[Compatibility]].
 
 ## Can I sell it? / Is it open source?
 

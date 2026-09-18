@@ -28,6 +28,7 @@ players with hash verification and retry messaging. No resource pack experience 
 | Mechanics | [[Mechanics]] |
 | Resource packs | [[Resource packs]] |
 | Commands & permissions | [[Commands]] |
+| In-game YAML editor | [[Editor]] |
 | Developer API | [[Developer API]] |
 | Version compatibility | [[Compatibility]] |
 | Security | [[Security]] |

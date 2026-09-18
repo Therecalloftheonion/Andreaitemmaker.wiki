@@ -36,7 +36,7 @@ experience needed.
    ```
 5. Players receive the pack automatically on join (`pack.send-on-join` is on by default).
    Port **8163** must be reachable from their clients, or host the generated `pack/`
-   folder anywhere and set `pack.public-url` (see [resource-packs.md](resource-packs.md)).
+   folder anywhere and set `pack.public-url` (see [[Getting started]]).
 
 ## First reload
 
@@ -59,4 +59,4 @@ malformed file never leaves the plugin half-loaded.
 - `assets/textures/` → your own `.png` files (`.png.mcmeta` animations supported)
 - `assets/models/` → your own model `.json` files (Blockbench exports, Bedrock or Java)
 
-See [configuration.md](configuration.md) for every option.
+See [[Getting started]] for every option.

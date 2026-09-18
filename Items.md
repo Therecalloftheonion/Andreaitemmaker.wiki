@@ -49,7 +49,7 @@ mechanics:
 | `glow` | adds enchantment glint |
 | `model` | path to a model in `assets/models/` (renders 3D in hand/inventory) |
 | `texture` | procedural texture settings (no image file needed) |
-| `mechanics` | behaviors — see [mechanics.md](mechanics.md) |
+| `mechanics` | behaviors — see [[Getting started]] |
 
 ## Food
 

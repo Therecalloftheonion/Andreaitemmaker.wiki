@@ -16,7 +16,7 @@ model: "assets/models/my_lamp.json"
 | `small` | use a small (baby) armor stand |
 | `consumable` | consume the item on placement |
 | `model` | model in `assets/models/` (the stand holds the item) |
-| `mechanics` | item mechanics (see [mechanics.md](mechanics.md)) |
+| `mechanics` | item mechanics (see [[Getting started]]) |
 
 ## Placing and picking up
 

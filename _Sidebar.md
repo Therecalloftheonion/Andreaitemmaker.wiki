@@ -10,6 +10,7 @@
 - [[Mechanics]]
 - [[Resource packs]]
 - [[Commands]]
+- [[Editor]]
 - [[Developer API]]
 - [[Compatibility]]
 - [[Security]]

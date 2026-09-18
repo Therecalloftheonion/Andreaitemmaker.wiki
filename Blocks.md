@@ -16,7 +16,7 @@ model: "assets/models/my_block.json"   # optional model (defaults to a generated
 | `base-block` | vanilla material used as the world hitbox. **One base block = one custom block.** Two custom blocks on the same base conflict and are rejected at load. |
 | `drops-item` | whether breaking drops the custom item |
 | `model` | model in `assets/models/`; without one, a generated cube with the item texture is used |
-| `mechanics` | item mechanics (see [mechanics.md](mechanics.md)) |
+| `mechanics` | item mechanics (see [[Getting started]]) |
 
 ## Placing and breaking
 
